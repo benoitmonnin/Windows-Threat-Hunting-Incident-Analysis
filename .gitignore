@@ -1,0 +1,8 @@
+*.evtx
+*.dmp
+*.msi
+*.exe
+*.dll
+raw-evidence/
+private/
+.env
